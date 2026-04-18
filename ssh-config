@@ -1,0 +1,47 @@
+Host pi-1 pi1
+  HostName 192.168.2.200
+  User clawdio
+  IdentityFile /ssh-keys/clawdio_agent
+  StrictHostKeyChecking no
+
+Host pi-2 pi2
+  HostName 192.168.2.205
+  User clawdio
+  IdentityFile /ssh-keys/clawdio_agent
+  StrictHostKeyChecking no
+
+Host bentomo-net bentomo
+  HostName 192.168.2.201
+  User clawdio
+  IdentityFile /ssh-keys/clawdio_agent
+  StrictHostKeyChecking no
+
+Host nextcloud nc
+  HostName 192.168.2.210
+  User clawdio
+  IdentityFile /ssh-keys/clawdio_agent
+  StrictHostKeyChecking no
+
+Host openclaw-host openclaw
+  HostName 192.168.2.60
+  User clawdio
+  IdentityFile /ssh-keys/clawdio_agent
+  StrictHostKeyChecking no
+
+Host bolex-cloud-1 bc1
+  HostName 79.72.49.182
+  User alex
+  IdentityFile /ssh-keys/bc1_key
+  StrictHostKeyChecking no
+
+Host bolex-cloud-2 bc2
+  HostName 130.110.233.63
+  User alex
+  IdentityFile /ssh-keys/bc2_key
+  StrictHostKeyChecking no
+
+Host wsl2 wsl
+  HostName 192.168.2.5
+  User alex
+  IdentityFile /ssh-keys/clawdio_agent
+  StrictHostKeyChecking no
