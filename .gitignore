@@ -3,6 +3,9 @@ data/
 *.db
 *.sqlite
 
+# Secrets
+.env
+
 # Python
 __pycache__/
 *.pyc

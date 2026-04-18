@@ -9,6 +9,8 @@ services:
       - /home/clawdio/.ssh:/ssh-keys:ro
       - ./ssh-config:/ssh-keys/config:ro
     environment:
-      - API_KEY=fleet-stats-2026
+      - API_KEY=${API_KEY:-changeme}
       - DB_PATH=/data/metrics.db
+    env_file:
+      - .env
     restart: unless-stopped
